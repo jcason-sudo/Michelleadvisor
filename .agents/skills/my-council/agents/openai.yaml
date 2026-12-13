@@ -1,0 +1,6 @@
+interface:
+  display_name: "My Council"
+  short_description: "On-demand mentor council (Mel Robbins & Léo Simão) with detailed session stories, quotes, and video links."
+  default_prompt: "Ask my council for advice on this and include exact session discussions and video links."
+policy:
+  allow_implicit_invocation: true
